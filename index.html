@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SUKBIT</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #f6efe8;
+    color: #4a4036;
+}
+
+/* ---------- HEADER ---------- */
+header {
+    background: #9c866c;
+    padding: 16px 48px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    letter-spacing: 4px;
+    color: #fff;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+}
+
+.nav-icons {
+    display: flex;
+    gap: 18px;
+    color: #fff;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+    height: 70vh;
+    background: #b7a48b;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding-bottom: 80px;
+}
+
+.hero p {
+    letter-spacing: 2px;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.hero h1 {
+    font-size: 120px;
+    letter-spacing: 10px;
+    font-weight: 500;
+}
+
+/* ---------- FONT INFO ---------- */
+.font-info {
+    background: #f6efe8;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.font-info h2 {
+    font-size: 22px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.font-info p {
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* ---------- PRODUCTS ---------- */
+.products {
+    background: #cdbba4;
+    padding: 80px 60px;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+.product {
+    text-align: center;
+}
+
+.product-box {
+    height: 220px;
+    background: #e6e6e6;
+    margin-bottom: 20px;
+}
+
+.product h4 {
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.product p {
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+/* ---------- FEATURES ---------- */
+.features {
+    background: #f6efe8;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 26px;
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+}
+
+.features-row {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-bottom: 30px;
+}
+
+.features-row span {
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+
+/* ---------- CATEGORIES ---------- */
+.categories {
+    background: #cdbba4;
+    padding: 80px 60px;
+    display: flex;
+    gap: 40px;
+}
+
+.categories-left {
+    display: flex;
+    align-items: center;
+}
+
+.categories-left h2 {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    letter-spacing: 3px;
+}
+
+.categories-right {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    flex: 1;
+}
+
+.category-box {
+    height: 260px;
+    background: #e6e6e6;
+    border: 6px solid #9c866c;
+}
+
+/* ---------- CUSTOMIZATION ---------- */
+.custom {
+    height: 420px;
+    background: #9c866c;
+    display: grid;
+    place-items: center;
+    color: #fff;
+    text-align: center;
+}
+
+.custom h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.custom button {
+    margin-top: 20px;
+    padding: 12px 36px;
+    border-radius: 30px;
+    border: none;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* ---------- REVIEWS ---------- */
+.reviews {
+    background: #f6efe8;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.reviews h2 {
+    font-size: 32px;
+    margin-bottom: 50px;
+}
+
+.review-layout {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.review-card {
+    width: 320px;
+    height: 260px;
+    background: #9c866c;
+    border-radius: 20px;
+}
+
+/* ---------- INSTAGRAM ---------- */
+.instagram {
+    background: #cdbba4;
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.instagram h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.instagram-grid {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.ig-box {
+    height: 220px;
+    background: #9c866c;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+    background: #4a4036;
+    color: #e6dccc;
+    padding: 60px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+footer h4 {
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 16px;
+}
+
+footer p, footer li {
+    font-size: 12px;
+    list-style: none;
+    margin-bottom: 8px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <div class="logo">SUKBIT</div>
+        <ul class="nav-links">
+            <li><a href="#">SHOP NOW</a></li>
+            <li><a href="#">MY SUKBIT</a></li>
+            <li><a href="#">MORE INFO</a></li>
+        </ul>
+        <div class="nav-icons">○ ○ ○</div>
+    </nav>
+</header>
+
+<section class="hero">
+    <p>LIGHTWEIGHT, FUNCTIONAL AND VERSATILE</p>
+    <h1>SUKBIT</h1>
+</section>
+
+<section class="font-info">
+    <h2>SUKBIT (ITC BENGUIAT CONDENSED)</h2>
+    <p>DESCRIPTION (MONTSERRAT)</p>
+</section>
+
+<section class="products">
+    <div class="products-grid">
+        <div class="product"><div class="product-box"></div><h4>NAME</h4><p>PRICE</p></div>
+        <div class="product"><div class="product-box"></div><h4>NAME</h4><p>PRICE</p></div>
+        <div class="product"><div class="product-box"></div><h4>NAME</h4><p>PRICE</p></div>
+        <div class="product"><div class="product-box"></div><h4>NAME</h4><p>PRICE</p></div>
+    </div>
+</section>
+
+<section class="features">
+    <h2>FEATURES OF THE PRODUCT</h2>
+    <div class="features-row">
+        <span>LIGHTWEIGHT</span>
+        <span>FUNCTIONAL</span>
+        <span>VERSATILE</span>
+    </div>
+</section>
+
+<section class="categories">
+    <div class="categories-left">
+        <h2>CATEGORIES</h2>
+    </div>
+    <div class="categories-right">
+        <div class="category-box"></div>
+        <div class="category-box"></div>
+    </div>
+</section>
+
+<section class="custom">
+    <div>
+        <h2>Customization Option</h2>
+        <p>Description</p>
+        <button>Customize My Sukbit</button>
+    </div>
+</section>
+
+<section class="reviews">
+    <h2>Reviews</h2>
+    <div class="review-layout">
+        <span>&lt;</span>
+        <div class="review-card"></div>
+        <span>&gt;</span>
+    </div>
+</section>
+
+<section class="instagram">
+    <h2>Follow us on Instagram</h2>
+    <p>@sukbitph</p>
+    <div class="instagram-grid">
+        <div class="ig-box"></div>
+        <div class="ig-box"></div>
+        <div class="ig-box"></div>
+        <div class="ig-box"></div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-grid">
+        <div><h4>Quick Links</h4><p>About</p><p>FAQ</p></div>
+        <div><h4>Contact</h4><p>shop@sukbitph.com</p></div>
+        <div><h4>Payment</h4><p>GCash</p><p>Visa</p></div>
+        <div><h4>Visit Us</h4><p>Philippines</p></div>
+    </div>
+</footer>
+
+</body>
+</html>
